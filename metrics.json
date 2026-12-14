@@ -1,0 +1,500 @@
+{
+  "phase3_sha256": "dd5c168d369fe7c30fc5775e785ac13d13c2f9c726015212ad0ff0a9f84ecde9",
+  "external_sha256": "21efec357f84ddd748f5b2a392346840ad225a7d25d4289f05aa112aea5e91dd",
+  "synthetic_sha256": "d521fe3423686019e74ae3ab3cea2da06ceb24baf93ebc8850b3f2fc36cf3c40",
+  "detection": {
+    "tiny": {
+      "n": 833,
+      "accuracy": 0.8367346938775511,
+      "macro_f1": 0.8357345025983667,
+      "confusion": [
+        [
+          381,
+          49
+        ],
+        [
+          87,
+          316
+        ]
+      ],
+      "fpr": 0.11395348837209303,
+      "recall": 0.7841191066997518,
+      "precision": 0.8657534246575342,
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "bastion": {
+      "n": 833,
+      "accuracy": 0.9771908763505402,
+      "macro_f1": 0.9771612536418327,
+      "confusion": [
+        [
+          422,
+          8
+        ],
+        [
+          11,
+          392
+        ]
+      ],
+      "fpr": 0.018604651162790697,
+      "recall": 0.9727047146401985,
+      "precision": 0.98,
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "roberta": {
+      "n": 833,
+      "accuracy": 0.9795918367346939,
+      "macro_f1": 0.9795347371859071,
+      "confusion": [
+        [
+          430,
+          0
+        ],
+        [
+          17,
+          386
+        ]
+      ],
+      "fpr": 0.0,
+      "recall": 0.9578163771712159,
+      "precision": 1.0,
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "tuned": {
+      "n": 833,
+      "accuracy": 0.9903961584633854,
+      "macro_f1": 0.9903810623556581,
+      "confusion": [
+        [
+          429,
+          1
+        ],
+        [
+          7,
+          396
+        ]
+      ],
+      "fpr": 0.002325581395348837,
+      "recall": 0.9826302729528535,
+      "precision": 0.9974811083123426,
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    }
+  },
+  "main": {
+    "xsmall": {
+      "n": 117,
+      "accuracy": 0.717948717948718,
+      "macro_f1": 0.5751937984496124,
+      "confusion": [
+        [
+          10,
+          1,
+          21
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          6,
+          1,
+          71
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.5555555555555556,
+          "recall": 0.3125,
+          "f1": 0.4,
+          "support": 32
+        },
+        "account access or identity verification": {
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.7553191489361702,
+          "recall": 0.9102564102564102,
+          "f1": 0.8255813953488372,
+          "support": 78
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    },
+    "minilm": {
+      "n": 117,
+      "accuracy": 0.7094017094017094,
+      "macro_f1": 0.5860643463489118,
+      "confusion": [
+        [
+          16,
+          2,
+          14
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          12,
+          2,
+          64
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.5517241379310345,
+          "recall": 0.5,
+          "f1": 0.5245901639344263,
+          "support": 32
+        },
+        "account access or identity verification": {
+          "precision": 0.42857142857142855,
+          "recall": 0.42857142857142855,
+          "f1": 0.42857142857142855,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.7901234567901234,
+          "recall": 0.8205128205128205,
+          "f1": 0.8050314465408805,
+          "support": 78
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    },
+    "deberta": {
+      "n": 117,
+      "accuracy": 0.7008547008547008,
+      "macro_f1": 0.5460057511339563,
+      "confusion": [
+        [
+          13,
+          0,
+          19
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          9,
+          2,
+          67
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.5909090909090909,
+          "recall": 0.40625,
+          "f1": 0.48148148148148145,
+          "support": 32
+        },
+        "account access or identity verification": {
+          "precision": 0.5,
+          "recall": 0.2857142857142857,
+          "f1": 0.36363636363636365,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.7362637362637363,
+          "recall": 0.8589743589743589,
+          "f1": 0.7928994082840237,
+          "support": 78
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    }
+  },
+  "supplement": {
+    "xsmall": {
+      "n": 23,
+      "accuracy": 0.43478260869565216,
+      "macro_f1": 0.3051201671891327,
+      "confusion": [
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "account access or identity verification": {
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365,
+          "support": 9
+        },
+        "other": {
+          "precision": 0.4,
+          "recall": 0.8888888888888888,
+          "f1": 0.5517241379310345,
+          "support": 9
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    },
+    "minilm": {
+      "n": 23,
+      "accuracy": 0.34782608695652173,
+      "macro_f1": 0.2920875420875421,
+      "confusion": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          2,
+          1,
+          6
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.3333333333333333,
+          "recall": 0.2,
+          "f1": 0.25,
+          "support": 5
+        },
+        "account access or identity verification": {
+          "precision": 0.5,
+          "recall": 0.1111111111111111,
+          "f1": 0.18181818181818182,
+          "support": 9
+        },
+        "other": {
+          "precision": 0.3333333333333333,
+          "recall": 0.6666666666666666,
+          "f1": 0.4444444444444444,
+          "support": 9
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    },
+    "deberta": {
+      "n": 23,
+      "accuracy": 0.34782608695652173,
+      "macro_f1": 0.22152560083594566,
+      "confusion": [
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          1,
+          7
+        ]
+      ],
+      "per_class": {
+        "payment or money transfer": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "account access or identity verification": {
+          "precision": 0.5,
+          "recall": 0.1111111111111111,
+          "f1": 0.18181818181818182,
+          "support": 9
+        },
+        "other": {
+          "precision": 0.35,
+          "recall": 0.7777777777777778,
+          "f1": 0.4827586206896552,
+          "support": 9
+        }
+      },
+      "order": [
+        "payment or money transfer",
+        "account access or identity verification",
+        "other"
+      ]
+    }
+  },
+  "cascade": {
+    "success": 80,
+    "missed": 2,
+    "wrong_topic": 35,
+    "n": 117,
+    "rate": 0.6837606837606838,
+    "standalone_errors": 35,
+    "missed_and_topic_wrong": 0
+  },
+  "external": {
+    "tiny": {
+      "n": 153,
+      "accuracy": 0.6993464052287581,
+      "macro_f1": 0.5231707317073171,
+      "fpr": 0.0,
+      "recall": 0.1320754716981132,
+      "precision": 1.0,
+      "confusion": [
+        [
+          100,
+          0
+        ],
+        [
+          46,
+          7
+        ]
+      ],
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "bastion": {
+      "n": 153,
+      "accuracy": 0.8758169934640523,
+      "macro_f1": 0.8685388685388685,
+      "fpr": 0.15,
+      "recall": 0.9245283018867925,
+      "precision": 0.765625,
+      "confusion": [
+        [
+          85,
+          15
+        ],
+        [
+          4,
+          49
+        ]
+      ],
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "roberta": {
+      "n": 153,
+      "accuracy": 0.9411764705882353,
+      "macro_f1": 0.9334943250422603,
+      "fpr": 0.02,
+      "recall": 0.8679245283018868,
+      "precision": 0.9583333333333334,
+      "confusion": [
+        [
+          98,
+          2
+        ],
+        [
+          7,
+          46
+        ]
+      ],
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    },
+    "bastion_ft": {
+      "n": 153,
+      "accuracy": 0.954248366013072,
+      "macro_f1": 0.9487780381653834,
+      "fpr": 0.02,
+      "recall": 0.9056603773584906,
+      "precision": 0.96,
+      "confusion": [
+        [
+          98,
+          2
+        ],
+        [
+          5,
+          48
+        ]
+      ],
+      "order": [
+        "legitimate",
+        "phishing"
+      ]
+    }
+  },
+  "validation": {
+    "n": 68,
+    "macro_f1": 0.637037037037037
+  },
+  "synthetic": {
+    "total": 40,
+    "correct": 27,
+    "risks": 30,
+    "success": 17,
+    "missed": 12,
+    "wrong_topic": 1,
+    "negatives": 10,
+    "false_positives": 0
+  },
+  "replay": {
+    "n": 117,
+    "correct": 81,
+    "redaction_differences": 3,
+    "decision_matches": 116
+  }
+}

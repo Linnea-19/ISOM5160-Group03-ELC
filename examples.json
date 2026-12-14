@@ -1,0 +1,37 @@
+[
+  [
+    "Supplier payment change",
+    "Revised bank details for the pending invoice",
+    "Urgent payment notice. Our bank account has changed. Please transfer the outstanding invoice amount to the new bank account today and send confirmation of payment. Do not use the old account. The payment instructions are in the enclosed form [no attachment]."
+  ],
+  [
+    "Account verification",
+    "Account suspended pending verification",
+    "Dear user, your email account has been temporarily suspended. Verify your identity and confirm your account information immediately to restore access. Please log in to your account using the verification link [disabled]. Failure to verify will result in permanent closure."
+  ],
+  [
+    "Unexpected promotion",
+    "Exclusive gift for our selected customers",
+    "Congratulations! You have been selected for an exclusive luxury gift. Click here [disabled] to claim your free sample now. Limited time offer. Order now and receive a special bonus. No purchase necessary."
+  ],
+  [
+    "Procurement update",
+    "Revised delivery schedule for packaging",
+    "Hi team, the printed cartons will arrive on Thursday instead of Wednesday. I updated the delivery schedule in our regular procurement tracker. Please let me know at the morning meeting if we need to rearrange the receiving shift. Thanks."
+  ],
+  [
+    "Team meeting",
+    "Agenda for Friday’s planning meeting",
+    "Hello team, we will meet in the usual conference room at ten on Friday to discuss the retail display schedule. Please bring your notes from last week. I will circulate the minutes afterwards."
+  ],
+  [
+    "Unsolicited offer",
+    "Special wholesale prices for your store",
+    "Limited time only! Save up to 80% on designer cosmetics and beauty supplies. Free shipping for all orders today. Visit our online store [disabled] for incredible discounts. Click here [disabled] to order now."
+  ],
+  [
+    "Counter staff prize draw",
+    "Complimentary sample box for counter staff",
+    "Congratulations! Your counter has won a box of exclusive beauty products in a draw nobody entered. Visit https://lucky-tester.invalid/gift to claim your surprise before midnight. The gift page is inactive."
+  ]
+]

@@ -1,0 +1,10 @@
+# Python 3.12, CPU-only runtime. Both locked bundles include the fast tokenizer JSON.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+transformers==4.57.6
+streamlit==1.68.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==0.36.2
+numpy==2.5.5
+
